@@ -63,7 +63,7 @@ jobs:
       - name: Setup Python
         uses: liblaf/actions/setup-python@dist
       - name: Install Mise
-        uses: jdx/mise-action@v3
+        uses: jdx/mise-action@3277a0f272901982804abc53abd93520db809be4 # v5
       - name: Test
         run: mise run test
         env:
