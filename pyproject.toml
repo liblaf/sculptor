@@ -63,7 +63,7 @@ dependencies = [
   "pooch>=1.8.2,<2",
   "pyvista>=0.45.0,<0.46",
   "rich",
-  "trimesh>=4.6.8,<5",
+  "trimesh>=5.2.5,<6",
 ]
 description = "Add your description here"
 dynamic = ["version"]
